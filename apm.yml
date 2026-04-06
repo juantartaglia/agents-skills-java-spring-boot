@@ -1,0 +1,7 @@
+name: java-spring-boot
+version: 1.0.0
+description: Java Spring Boot guidance for application design, dependency injection, and Spring Boot conventions.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
